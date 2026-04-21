@@ -1,3 +1,4 @@
+import 'package:firstproject/screen/chat_screen.dart';
 import 'package:firstproject/screen/login_screen.dart';
 import 'package:firstproject/screen/student_screen.dart';
 import 'package:flutter/material.dart';
@@ -6,6 +7,7 @@ import 'utils/export.dart';
 import 'package:firstproject/screen/calculator.dart';
 import 'package:firstproject/screen/homepage.dart';
 import 'package:firstproject/screen/product_screen.dart';
+
 
 void main() async {
   WidgetsFlutterBinding.ensureInitialized();
@@ -29,7 +31,7 @@ class MyApp extends StatelessWidget {
       theme: ThemeData(
         colorScheme: ColorScheme.fromSeed(seedColor: Colors.deepPurple),
       ),
-      home: LoginPage(),
+      home: ChatPage(username: 'Barte'),
     );
   }
 }
